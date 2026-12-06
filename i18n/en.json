@@ -1,0 +1,14 @@
+{
+  "title": "SYSTEM",
+  "cpu": "Processor",
+  "temperature": "Temperature",
+  "memory": "Memory",
+  "battery": "Battery",
+  "charging": "Charging",
+  "disk": "Home disk",
+  "free": "%1 GiB free",
+  "uptime": "Uptime",
+  "hours": "%1 h %2 min",
+  "unavailable": "Unavailable",
+  "subtitle": "SYSTEM MONITOR"
+}
